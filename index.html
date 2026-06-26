@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神奈川ステンレス M&A・業務提携 提案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb; /* 非常に薄いグレー（白基調） */
+            color: #1f2937;
+            overflow: hidden; /* 全体のスクロールを防ぐ */
+        }
+        
+        #slide-viewport {
+            width: 100vw;
+            height: calc(100vh - 80px); /* 下部タブの分を引く */
+            overflow: hidden;
+            position: relative;
+        }
+
+        #slide-container {
+            display: flex;
+            width: 500vw; /* スライド5枚分 */
+            height: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slide {
+            width: 100vw;
+            height: 100%;
+            padding: 2rem 4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: #ffffff;
+            box-sizing: border-box;
+        }
+
+        /* コンテンツの最大幅を制限して読みやすく */
+        .slide-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        #bottom-nav {
+            height: 80px;
+            background-color: #ffffff;
+            border-top: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            z-index: 10;
+            padding: 0 1rem;
+            overflow-x: auto; /* スマホ等でタブが多い場合用 */
+        }
+
+        .nav-btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            color: #4b5563;
+            background-color: #f3f4f6;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-btn:hover {
+            background-color: #e5e7eb;
+        }
+
+        .nav-btn.active {
+            background-color: #2563eb; /* アネシスをイメージしたブルー */
+            color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        /* タイトルなどの装飾 */
+        h1 { border-left: 6px solid #2563eb; padding-left: 1rem; }
+        .highlight-box { background-color: #eff6ff; border: 1px solid #bfdbfe; }
+    </style>
+</head>
+<body>
+
+    <div id="slide-viewport">
+        <div id="slide-container">
+            
+            <!-- スライド1 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="text-4xl font-bold mb-8 text-gray-800">1. 神奈川ステンレスの現状（実態の共有）</h1>
+                    
+                    <div class="space-y-6 text-xl leading-relaxed">
+                        <div class="p-6 bg-gray-50 rounded-lg border border-gray-200">
+                            <h2 class="text-2xl font-bold text-blue-600 mb-3">■ 強み</h2>
+                            <p>グリストラップ部材などの制作において、<span class="font-bold text-red-600">他社にはない高い競争力と利益率</span>を持っている。</p>
+                        </div>
+
+                        <div class="p-6 bg-gray-50 rounded-lg border border-gray-200">
+                            <h2 class="text-2xl font-bold text-gray-700 mb-3">■ 課題（アナログな業務環境）</h2>
+                            <ul class="list-disc pl-6 space-y-2">
+                                <li>従業員15〜20名規模の町工場だが、<strong>事務所にPCが1台もない</strong>。</li>
+                                <li>業務はすべて<strong>「FAX・電話・紙と鉛筆」</strong>で回っている状態。</li>
+                                <li>旋盤やレーザー加工機などの設備は減価償却が終わっており、かなり老朽化している。</li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-8 p-6 highlight-box rounded-lg">
+                            <p class="text-2xl font-bold text-center text-blue-800">
+                                ⇒ 結論：非常に高い技術力はあるが、業務のDX化や設備のアップデートが完全に止まっている状態。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- スライド2 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="text-4xl font-bold mb-8 text-gray-800">2. M&A（完全買収）のコストシミュレーション（仮説）</h1>
+                    
+                    <div class="space-y-6 text-xl leading-relaxed">
+                        <p class="text-gray-500 text-base mb-4">※数字は一般的な製造業の目安をベースにした仮のシミュレーションです</p>
+                        
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="flex-1 p-6 bg-white border-2 border-gray-200 rounded-lg shadow-sm">
+                                <h3 class="text-gray-500 font-bold mb-1">想定売上</h3>
+                                <p class="text-3xl font-bold">5億円</p>
+                            </div>
+                            <div class="text-4xl text-gray-400">×</div>
+                            <div class="flex-1 p-6 bg-white border-2 border-gray-200 rounded-lg shadow-sm">
+                                <h3 class="text-gray-500 font-bold mb-1">想定経常利益率</h3>
+                                <p class="text-3xl font-bold">5%</p>
+                            </div>
+                            <div class="text-4xl text-gray-400">=</div>
+                            <div class="flex-1 p-6 bg-blue-50 border-2 border-blue-200 rounded-lg shadow-sm">
+                                <h3 class="text-blue-600 font-bold mb-1">年間経常利益</h3>
+                                <p class="text-3xl font-bold text-blue-800">約2,500万円</p>
+                            </div>
+                        </div>
+
+                        <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-gray-200 pb-2 mb-4">■ 買収にかかる初期費用（推定）</h2>
+                        <ul class="space-y-4">
+                            <li class="flex justify-between items-center bg-gray-50 p-4 rounded"><span class="font-bold">純資産（横浜市の土地・家屋）</span> <span>約 1億円</span></li>
+                            <li class="flex justify-between items-center bg-gray-50 p-4 rounded"><span class="font-bold">のれん代（利益の3〜5年分）</span> <span>約 1.25億円</span></li>
+                            <li class="flex justify-between items-center bg-gray-50 p-4 rounded"><span class="font-bold">既存設備（老朽化しているが必須）</span> <span>約 5,000万円</span></li>
+                        </ul>
+                        
+                        <div class="mt-6 p-4 bg-gray-800 text-white rounded-lg flex justify-between items-center">
+                            <span class="text-2xl font-bold">初期買収額 合計</span>
+                            <span class="text-4xl font-bold text-red-400">約 2億7,500万円 <span class="text-2xl">（約3億円弱）</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- スライド3 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="text-4xl font-bold mb-8 text-gray-800">3. 見えない追加コストと経営リスク</h1>
+                    
+                    <div class="space-y-8 text-xl leading-relaxed">
+                        
+                        <div>
+                            <h2 class="text-2xl font-bold text-red-600 mb-4 flex items-center gap-2">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                設備投資リスク
+                            </h2>
+                            <div class="p-6 bg-red-50 border border-red-200 rounded-lg">
+                                <p class="mb-2">老朽化した加工機械が故障した場合、すぐに追加投資（約1億円規模）が必要になる。</p>
+                                <p class="font-bold text-red-800 text-2xl mt-4 bg-white p-4 rounded inline-block shadow-sm">
+                                    ⇒ 総投資額は約4億円に膨らむ。<br>
+                                    <span class="text-xl">4億円投資して年間リターンが2,500万円では、投資回収のハードルが高すぎる。</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">■ アネシスにとっての異業種リスク</h2>
+                            <ul class="list-disc pl-6 space-y-4 bg-gray-50 p-6 rounded-lg border border-gray-200">
+                                <li>製造業特有の<strong>「在庫リスク・為替リスク・地政学リスク」</strong>を新たに抱え込むことになる。</li>
+                                <li>当社には製造業の経営やマネジメント経験を持つ幹部がおらず、<span class="font-bold text-red-600 border-b-2 border-red-200">本業の利益を食いつぶす可能性が極めて高い。</span></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- スライド4 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="text-4xl font-bold mb-8 text-gray-800">4. 結論と今後の方向性（次善の策）</h1>
+                    
+                    <div class="space-y-8 text-xl leading-relaxed">
+                        
+                        <div class="text-center p-8 bg-blue-600 text-white rounded-xl shadow-lg transform hover:scale-[1.02] transition-transform">
+                            <h2 class="text-2xl font-bold opacity-90 mb-2">方針</h2>
+                            <p class="text-4xl font-bold">M&A（完全買収）は見送り、<br><span class="text-yellow-300">「業務提携によるDX支援」</span>を提案する。</p>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-8 mt-8">
+                            <div class="p-6 bg-white rounded-lg border-t-4 border-blue-500 shadow">
+                                <h3 class="text-2xl font-bold text-gray-800 mb-4">具体的なアクション</h3>
+                                <ul class="list-disc pl-6 space-y-3 text-gray-600">
+                                    <li>アネシスから人員（週1〜2日）と、PC・システム環境を提供。</li>
+                                    <li>アネシスの案件（グリストラップ部材など）に限定してシステム化し、停滞している納期を加速させる。</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-6 bg-white rounded-lg border-t-4 border-green-500 shadow">
+                                <h3 class="text-2xl font-bold text-gray-800 mb-4">狙い</h3>
+                                <p class="text-gray-600 font-bold text-2xl leading-snug">
+                                    巨額のリスクを背負うことなく、自社の利益の源泉である部材供給ラインを延命させる。
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- スライド5 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="text-4xl font-bold mb-8 text-gray-800">5. 今後のマイルストーン（タイムスケジュール）</h1>
+                    
+                    <div class="relative border-l-4 border-blue-200 ml-6 space-y-10 py-4">
+                        
+                        <div class="relative pl-8">
+                            <div class="absolute w-6 h-6 bg-blue-500 rounded-full -left-[15px] top-1 border-4 border-white"></div>
+                            <h3 class="text-2xl font-bold text-blue-600 mb-2">〜 7月10日（次回の事業部会議まで）：採算性の検証</h3>
+                            <ul class="list-disc pl-5 text-lg text-gray-600 space-y-1">
+                                <li>グリストラップ部材などの案件量・売上を集計。</li>
+                                <li>当社から派遣する社員の人件費やシステム導入費用を算出し、投資回収（ペイできるか）のシミュレーションを完了させる。</li>
+                            </ul>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <div class="absolute w-6 h-6 bg-blue-300 rounded-full -left-[15px] top-1 border-4 border-white"></div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">7月後半：服部社長への正式提案</h3>
+                            <p class="text-lg text-gray-600">
+                                採算が取れると判断できた場合、神奈川ステンレス様へ「DX支援型・業務提携」の提案書を持参し、交渉を行う。
+                            </p>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <div class="absolute w-6 h-6 bg-gray-300 rounded-full -left-[15px] top-1 border-4 border-white"></div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">8月以降：契約締結・人員アサイン</h3>
+                            <ul class="list-disc pl-5 text-lg text-gray-600 space-y-1">
+                                <li>先方との合意形成後、業務提携契約の締結。</li>
+                                <li>実際に派遣するサポート人員の選定およびPC等の環境手配をスタート。</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 下部タブナビゲーション -->
+    <div id="bottom-nav">
+        <button class="nav-btn active" onclick="goToSlide(0)">1. 現状</button>
+        <button class="nav-btn" onclick="goToSlide(1)">2. コスト検証</button>
+        <button class="nav-btn" onclick="goToSlide(2)">3. リスク</button>
+        <button class="nav-btn" onclick="goToSlide(3)">4. 結論・方向性</button>
+        <button class="nav-btn" onclick="goToSlide(4)">5. スケジュール</button>
+    </div>
+
+    <script>
+        // スライド切り替えのロジック
+        function goToSlide(index) {
+            // スライドを移動 (1スライド = 100vw)
+            const container = document.getElementById('slide-container');
+            container.style.transform = `translateX(-${index * 100}vw)`;
+
+            // タブの見た目を更新
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach((btn, i) => {
+                if (i === index) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
